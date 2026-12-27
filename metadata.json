@@ -1,0 +1,9 @@
+{
+  "uuid": "gpa-gnome-qs@karom.local",
+  "name": "GlobalProtect Quick Settings",
+  "description": "Connect and disconnect the Palo Alto GlobalProtect VPN from Quick Settings, and see its status and connection details. Never connects on its own.",
+  "shell-version": ["48"],
+  "settings-schema": "org.gnome.shell.extensions.gpa-gnome-qs",
+  "gettext-domain": "gpa-gnome-qs",
+  "version": 1
+}

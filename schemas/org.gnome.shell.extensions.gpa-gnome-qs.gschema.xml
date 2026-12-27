@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<schemalist gettext-domain="gpa-gnome-qs">
+  <schema id="org.gnome.shell.extensions.gpa-gnome-qs"
+          path="/org/gnome/shell/extensions/gpa-gnome-qs/">
+    <key name="portal" type="s">
+      <default>''</default>
+      <summary>Portal address</summary>
+      <description>Portal host (optionally host:port). Empty means use the portal GlobalProtect already knows.</description>
+    </key>
+    <key name="cli-path" type="s">
+      <default>''</default>
+      <summary>Path to the globalprotect command</summary>
+      <description>Empty means search PATH, then /usr/bin and the GlobalProtect install directory.</description>
+    </key>
+    <key name="poll-seconds" type="i">
+      <range min="0" max="3600"/>
+      <default>60</default>
+      <summary>Status refresh interval while connected</summary>
+      <description>Seconds between background status checks while connected. 0 disables background checks. Nothing is polled while disconnected or while a connection is pending.</description>
+    </key>
+  </schema>
+</schemalist>
