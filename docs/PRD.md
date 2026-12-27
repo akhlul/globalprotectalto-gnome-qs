@@ -2,7 +2,7 @@
 
 | | |
 |---|---|
-| Status | Draft v0.2 (scope: one extension; UUID `gpa-gnome-qs@karom.local`) |
+| Status | Draft v0.2 (scope: one extension; UUID `globalprotectalto-gnome-qs@cawacode.web.id`) |
 | Date | 2026-12-21 |
 | Target | GNOME Shell 48 (Wayland), ESM extension format |
 | Reference host | minorica — Void Linux, runit, elogind, no systemd |
@@ -14,7 +14,7 @@
 
 Confirmed by the user before implementation:
 
-- **One extension**, UUID `gpa-gnome-qs@karom.local`.
+- **One extension**, UUID `globalprotectalto-gnome-qs@cawacode.web.id`.
 - **Features:** connect, disconnect, and show connection **status and details**
   (gateway, description, assigned IP, gateway IP, protocol, uptime, user, portal,
   last message).
@@ -273,7 +273,7 @@ gpa-gnome-qs/
 
 ```json
 {
-  "uuid": "gpa-gnome-qs@karom.local",
+  "uuid": "globalprotectalto-gnome-qs@cawacode.web.id",
   "name": "GlobalProtect Quick Settings",
   "description": "Quick Settings toggle for the Palo Alto GlobalProtect VPN client.",
   "shell-version": ["48"],
@@ -282,7 +282,7 @@ gpa-gnome-qs/
 }
 ```
 
-The UUID is confirmed as `gpa-gnome-qs@karom.local`. Scope is a single extension.
+The UUID is confirmed as `globalprotectalto-gnome-qs@cawacode.web.id`. Scope is a single extension.
 
 ### 9.3 Modules and data flow
 

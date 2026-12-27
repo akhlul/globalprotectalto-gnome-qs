@@ -1,4 +1,4 @@
-UUID := gpa-gnome-qs@karom.local
+UUID := globalprotectalto-gnome-qs@cawacode.web.id
 DEST := $(HOME)/.local/share/gnome-shell/extensions/$(UUID)
 ZIP  := dist/$(UUID).shell-extension.zip
 

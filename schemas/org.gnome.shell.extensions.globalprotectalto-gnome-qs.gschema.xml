@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<schemalist gettext-domain="gpa-gnome-qs">
-  <schema id="org.gnome.shell.extensions.gpa-gnome-qs"
-          path="/org/gnome/shell/extensions/gpa-gnome-qs/">
+<schemalist gettext-domain="globalprotectalto-gnome-qs">
+  <schema id="org.gnome.shell.extensions.globalprotectalto-gnome-qs"
+          path="/org/gnome/shell/extensions/globalprotectalto-gnome-qs/">
     <key name="portal" type="s">
       <default>''</default>
       <summary>Portal address</summary>
